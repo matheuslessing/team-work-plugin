@@ -1,5 +1,12 @@
 # Teamwork Suite (`teamwork` + `harness-forge`)
 
+![Node.js](https://img.shields.io/badge/Node.js-ESM-1F2937?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![MCP](https://img.shields.io/badge/MCP-stdio%20server-1F2937?style=flat-square)
+![Devin](https://img.shields.io/badge/Devin-CLI%20%26%20Cloud-1F2937?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-1F2937?style=flat-square)
+
+**In 30 seconds:** Running a single AI agent on a large task often leads to context drift, overengineering, or the agent approving its own mistakes. This repository bundles two Node.js plugins for **Devin** and **Antigravity** that split execution into isolated agent roles (explore, implement in git worktrees, audit/review, verify), enforce safety and conventions deterministically through code hooks and an embedded **MCP (`stdio`) server**, and require **human approval (HITL)** before promoting changes to skills or project memory.
+
 > **Multi-Plugin Engineering Suite** for **Devin CLI / Devin Cloud** and **Google Antigravity** bundling two decoupled, self-contained plugins:
 > 1. **`plugins/teamwork/`** — Autonomous Dual-Track LTS execution harness (`Sentinel -> Orchestrator -> Explorers -> Contract Freeze -> Isolated Worktree Workers + E2E Test Track -> Adversarial & Forensic Gate -> Harness² Propose-Probe-Compose -> Victory Audit`).
 > 2. **`plugins/harness-forge/`** — **SkillOps** 5-tuple skill factory & legacy migrator, **PMSP Project Memory** (`.memory/` + compiled `memory.rc.json`), **4-barrier standard enforcement**, embedded **`stdio` MCP server**, drift detector, and **`Skill-Use`** benchmark suite.
